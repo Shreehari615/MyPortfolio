@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shreehari S V | Full Stack Developer & MCA Student</title>
+  <meta name="description" content="Portfolio of Shreehari S V — MCA student and full-stack developer from Bengaluru, India. Explore projects in crypto tracking, cybersecurity, AI, and computer vision." />
+  <meta property="og:title" content="Shreehari S V | Portfolio" />
+  <meta property="og:description" content="Full Stack Developer | MCA Student at BMS Institute of Technology" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated Background -->
+  <div class="bg-canvas" id="bgCanvas"></div>
+  <div class="noise-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>SSV<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="mailto:shreeharisvbhat2005@gmail.com" class="nav-cta" id="navCta">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#skills" class="mob-link">Skills</a></li>
+      <li><a href="#projects" class="mob-link">Projects</a></li>
+      <li><a href="#education" class="mob-link">Education</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for Opportunities
+      </div>
+      <h1 class="hero-title">
+        <span class="title-line">Hi, I'm</span>
+        <span class="title-name gradient-text">Shreehari S V</span>
+      </h1>
+      <div class="hero-typewriter">
+        <span class="tw-prefix">I build </span>
+        <span class="tw-text" id="typewriter"></span>
+        <span class="tw-cursor">|</span>
+      </div>
+      <p class="hero-desc">
+        MCA student at BMS Institute of Technology, Bengaluru — crafting full-stack applications, 
+        AI-powered systems, and real-time web experiences that make a difference.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary" id="heroViewWork">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+          View My Work
+        </a>
+        <a href="mailto:shreeharisvbhat2005@gmail.com" class="btn btn-secondary" id="heroContact">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Get In Touch
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/Shreehari615" target="_blank" rel="noopener" class="social-link" id="heroGithub" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/shreehari-s-v-694191284/" target="_blank" rel="noopener" class="social-link" id="heroLinkedin" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="mailto:shreeharisvbhat2005@gmail.com" class="social-link" id="heroEmail" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="photo-wrapper">
+        <div class="photo-ring ring-1"></div>
+        <div class="photo-ring ring-2"></div>
+        <div class="photo-ring ring-3"></div>
+        <img src="photo.jpg" alt="Shreehari S V" class="hero-photo" id="heroPhoto" />
+        <div class="photo-glow"></div>
+      </div>
+      <div class="floating-card card-1">
+        <div class="fc-icon">🎓</div>
+        <div class="fc-text">
+          <div class="fc-label">CGPA</div>
+          <div class="fc-value">9.0 / 10</div>
+        </div>
+      </div>
+      <div class="floating-card card-2">
+        <div class="fc-icon">🚀</div>
+        <div class="fc-text">
+          <div class="fc-label">Projects</div>
+          <div class="fc-value">5+ Built</div>
+        </div>
+      </div>
+      <div class="floating-card card-3">
+        <div class="fc-icon">📍</div>
+        <div class="fc-text">
+          <div class="fc-label">Based In</div>
+          <div class="fc-value">Bengaluru</div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll down</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="about-lead">
+            I'm a passionate <strong>Full Stack Developer</strong> and MCA student at 
+            <strong>BMS Institute of Technology and Management</strong>, Bengaluru, with a strong 
+            academic record (CGPA: 9.0).
+          </p>
+          <p>
+            My journey in tech started with a BCA from S R N M N College under Kuvempu University 
+            (CGPA: 9.31), where I built a deep foundation in computer science fundamentals. 
+            I thrive at the intersection of <strong>web development, artificial intelligence, 
+            and cybersecurity</strong>.
+          </p>
+          <p>
+            I love solving complex problems — whether it's tracking 100+ cryptocurrencies in 
+            real-time, building an AI-powered home search assistant, or creating platforms that 
+            make people safer online. Beyond code, I'm an avid chess player and love logical 
+            problem solving.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item" id="stat1">
+              <div class="stat-num" data-target="9">0</div>
+              <div class="stat-label">CGPA (MCA)</div>
+            </div>
+            <div class="stat-item" id="stat2">
+              <div class="stat-num" data-target="5">0</div>
+              <div class="stat-label">Projects</div>
+            </div>
+            <div class="stat-item" id="stat3">
+              <div class="stat-num" data-target="94">0</div>
+              <div class="stat-label">PUC %</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-cards reveal">
+          <div class="info-card" id="infoCard1">
+            <div class="ic-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.58-7 8-7s8 3 8 7"/></svg>
+            </div>
+            <div class="ic-body">
+              <div class="ic-title">Full Stack Development</div>
+              <div class="ic-desc">React, Python, Django, REST APIs, Vite — end-to-end app builder</div>
+            </div>
+          </div>
+          <div class="info-card" id="infoCard2">
+            <div class="ic-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="ic-body">
+              <div class="ic-title">Cybersecurity & AI</div>
+              <div class="ic-desc">Computer vision, deep learning (YOLO), security awareness platforms</div>
+            </div>
+          </div>
+          <div class="info-card" id="infoCard3">
+            <div class="ic-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <div class="ic-body">
+              <div class="ic-title">Real-Time Systems</div>
+              <div class="ic-desc">Live data dashboards, Firebase, WebSocket, CI/CD with Vercel</div>
+            </div>
+          </div>
+          <div class="info-card" id="infoCard4">
+            <div class="ic-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19V6l12-3v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="15" r="3"/></svg>
+            </div>
+            <div class="ic-body">
+              <div class="ic-title">Chess & Problem Solving</div>
+              <div class="ic-desc">Strategic thinker, competitive logic puzzles & algorithmic challenges</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+      </div>
+      <div class="skills-grid reveal">
+        <div class="skill-category" id="skillCat1">
+          <div class="sc-header">
+            <div class="sc-icon">💻</div>
+            <h3>Programming Languages</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill pill-python">Python</span>
+            <span class="skill-pill pill-java">Java</span>
+            <span class="skill-pill pill-c">C</span>
+            <span class="skill-pill pill-js">JavaScript</span>
+          </div>
+        </div>
+        <div class="skill-category" id="skillCat2">
+          <div class="sc-header">
+            <div class="sc-icon">⚛️</div>
+            <h3>Frameworks & Libraries</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill pill-react">React</span>
+            <span class="skill-pill pill-django">Django</span>
+            <span class="skill-pill pill-vite">Vite</span>
+            <span class="skill-pill pill-tailwind">Tailwind CSS</span>
+            <span class="skill-pill pill-opencv">OpenCV</span>
+          </div>
+        </div>
+        <div class="skill-category" id="skillCat3">
+          <div class="sc-header">
+            <div class="sc-icon">🗄️</div>
+            <h3>Database & Backend</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill pill-sql">SQL</span>
+            <span class="skill-pill pill-oracle">Oracle</span>
+            <span class="skill-pill pill-dbms">DBMS</span>
+            <span class="skill-pill pill-firebase">Firebase</span>
+          </div>
+        </div>
+        <div class="skill-category" id="skillCat4">
+          <div class="sc-header">
+            <div class="sc-icon">🛠️</div>
+            <h3>Tools & Concepts</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill pill-git">Git</span>
+            <span class="skill-pill pill-vscode">VS Code</span>
+            <span class="skill-pill pill-oop">OOP</span>
+            <span class="skill-pill pill-dsa">DSA</span>
+            <span class="skill-pill pill-agile">Agile</span>
+            <span class="skill-pill pill-cicd">CI/CD</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="proficiency reveal">
+        <h3 class="prof-title">Core Proficiency</h3>
+        <div class="prof-bars">
+          <div class="prof-bar-item" id="profReact">
+            <div class="pb-label"><span>React & Frontend</span><span class="pb-pct">88%</span></div>
+            <div class="pb-track"><div class="pb-fill" data-width="88"></div></div>
+          </div>
+          <div class="prof-bar-item" id="profPython">
+            <div class="pb-label"><span>Python & Backend</span><span class="pb-pct">85%</span></div>
+            <div class="pb-track"><div class="pb-fill" data-width="85"></div></div>
+          </div>
+          <div class="prof-bar-item" id="profML">
+            <div class="pb-label"><span>Machine Learning & CV</span><span class="pb-pct">75%</span></div>
+            <div class="pb-track"><div class="pb-fill" data-width="75"></div></div>
+          </div>
+          <div class="prof-bar-item" id="profDB">
+            <div class="pb-label"><span>Database & SQL</span><span class="pb-pct">80%</span></div>
+            <div class="pb-track"><div class="pb-fill" data-width="80"></div></div>
+          </div>
+          <div class="prof-bar-item" id="profJava">
+            <div class="pb-label"><span>Java & OOP</span><span class="pb-pct">78%</span></div>
+            <div class="pb-track"><div class="pb-fill" data-width="78"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card featured-card reveal" id="projCoin">
+          <div class="project-badge">Featured</div>
+          <div class="project-header">
+            <div class="proj-icon">₿</div>
+            <div class="proj-links">
+              <a href="https://coinmonitor.vercel.app/" target="_blank" rel="noopener" class="proj-link" id="coinLive" aria-label="Live Demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="proj-name">CoinMonitor — Live Crypto Tracker</h3>
+          <p class="proj-desc">A real-time cryptocurrency dashboard tracking 100+ coins with live price updates, market data visualization, and responsive multi-device design.</p>
+          <ul class="proj-highlights">
+            <li>📊 Tracks 100+ cryptocurrencies with live data</li>
+            <li>⚡ 30–40% faster load via Vite code-splitting</li>
+            <li>📱 100% responsive — mobile, tablet, desktop</li>
+            <li>🚀 Deployed on Vercel with 99.9% uptime</li>
+          </ul>
+          <div class="proj-tags">
+            <span class="proj-tag">React</span>
+            <span class="proj-tag">Tailwind CSS</span>
+            <span class="proj-tag">Vite</span>
+            <span class="proj-tag">REST API</span>
+            <span class="proj-tag">Vercel</span>
+          </div>
+        </div>
+
+        <div class="project-card featured-card reveal" id="projCyber">
+          <div class="project-badge badge-purple">Featured</div>
+          <div class="project-header">
+            <div class="proj-icon proj-icon-shield">🛡️</div>
+            <div class="proj-links">
+              <a href="https://cyber-security-awareness-platform-v.vercel.app/login" target="_blank" rel="noopener" class="proj-link" id="cyberLive" aria-label="Live Demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="proj-name">Cybersecurity Awareness Platform</h3>
+          <p class="proj-desc">An interactive educational platform to raise cybersecurity awareness, featuring quizzes, threat simulations, and real-time security insights for users.</p>
+          <ul class="proj-highlights">
+            <li>🔐 Interactive security quizzes & modules</li>
+            <li>🌐 Full-stack with Django backend & React frontend</li>
+            <li>📋 User authentication & protected routes</li>
+            <li>🎯 Real-world threat scenario simulations</li>
+          </ul>
+          <div class="proj-tags">
+            <span class="proj-tag">React</span>
+            <span class="proj-tag">Django</span>
+            <span class="proj-tag">Python</span>
+            <span class="proj-tag">REST API</span>
+            <span class="proj-tag">Vercel</span>
+          </div>
+        </div>
+
+        <div class="project-card featured-card reveal" id="projHome">
+          <div class="project-badge badge-green">Featured</div>
+          <div class="project-header">
+            <div class="proj-icon proj-icon-home">🏠</div>
+            <div class="proj-links">
+              <a href="https://home-pilot-ai.vercel.app/" target="_blank" rel="noopener" class="proj-link" id="homeLive" aria-label="Live Demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="proj-name">HomePilot AI — Home Search Chatbot</h3>
+          <p class="proj-desc">An AI-powered conversational assistant that helps users discover and search for homes through natural language, providing smart property recommendations.</p>
+          <ul class="proj-highlights">
+            <li>🤖 Natural language property search</li>
+            <li>💬 Conversational AI chatbot interface</li>
+            <li>🏡 Smart home recommendations engine</li>
+            <li>📊 Real-time property data integration</li>
+          </ul>
+          <div class="proj-tags">
+            <span class="proj-tag">AI / LLM</span>
+            <span class="proj-tag">React</span>
+            <span class="proj-tag">Python</span>
+            <span class="proj-tag">Chatbot</span>
+            <span class="proj-tag">Vercel</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal" id="projAttend">
+          <div class="project-header">
+            <div class="proj-icon proj-icon-cv">👁️</div>
+            <div class="proj-links">
+              <a href="https://github.com/Shreehari615" target="_blank" rel="noopener" class="proj-link" id="attendGithub" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="proj-name">Automated Attendance System</h3>
+          <p class="proj-desc">A facial recognition-based attendance system with 90–95% accuracy, managing 50+ student records with real-time Firebase tracking.</p>
+          <ul class="proj-highlights">
+            <li>🎯 90–95% facial recognition accuracy</li>
+            <li>👥 50+ student records managed</li>
+            <li>🔥 Firebase real-time tracking</li>
+            <li>⬇️ 80% reduction in manual effort</li>
+          </ul>
+          <div class="proj-tags">
+            <span class="proj-tag">Python</span>
+            <span class="proj-tag">OpenCV</span>
+            <span class="proj-tag">Firebase</span>
+            <span class="proj-tag">Image Processing</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal" id="projFall">
+          <div class="project-header">
+            <div class="proj-icon proj-icon-yolo">🧠</div>
+            <div class="proj-links">
+              <a href="https://github.com/Shreehari615" target="_blank" rel="noopener" class="proj-link" id="fallGithub" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="proj-name">Human Fall Detection (Deep Learning)</h3>
+          <p class="proj-desc">Real-time activity recognition system achieving 85–90% accuracy using YOLO-based object detection with OpenCV at ~20 FPS for healthcare monitoring.</p>
+          <ul class="proj-highlights">
+            <li>🎯 85–90% activity recognition accuracy</li>
+            <li>⚡ ~20 FPS live video processing</li>
+            <li>📹 YOLO + OpenCV pipeline</li>
+            <li>🏥 Healthcare & elderly safety use case</li>
+          </ul>
+          <div class="proj-tags">
+            <span class="proj-tag">Python</span>
+            <span class="proj-tag">YOLO</span>
+            <span class="proj-tag">OpenCV</span>
+            <span class="proj-tag">Deep Learning</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="section section-alt" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Background</span>
+        <h2 class="section-title">Education <span class="gradient-text">Journey</span></h2>
+      </div>
+      <div class="timeline reveal">
+        <div class="timeline-line"></div>
+
+        <div class="timeline-item" id="edu1">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-year">2025 – 2027</div>
+            <div class="tl-badge">Currently Pursuing</div>
+            <h3 class="tl-degree">Master of Computer Applications (MCA)</h3>
+            <div class="tl-institution">BMS Institute of Technology and Management</div>
+            <div class="tl-location">📍 Bengaluru, India</div>
+            <div class="tl-cgpa">
+              <span class="cgpa-label">CGPA</span>
+              <span class="cgpa-value">9.0 / 10</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" id="edu2">
+          <div class="tl-dot tl-dot-2"></div>
+          <div class="tl-card">
+            <div class="tl-year">2022 – 2025</div>
+            <h3 class="tl-degree">Bachelor of Computer Applications (BCA)</h3>
+            <div class="tl-institution">S R N M N College, Shimoga</div>
+            <div class="tl-location">📍 Kuvempu University</div>
+            <div class="tl-cgpa">
+              <span class="cgpa-label">CGPA</span>
+              <span class="cgpa-value">9.31 / 10</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" id="edu3">
+          <div class="tl-dot tl-dot-3"></div>
+          <div class="tl-card">
+            <div class="tl-year">2022</div>
+            <h3 class="tl-degree">Pre-University Course (PUC)</h3>
+            <div class="tl-institution">SMSD PU College</div>
+            <div class="tl-location">📍 Koppa, Chikkamagaluru</div>
+            <div class="tl-cgpa">
+              <span class="cgpa-label">Score</span>
+              <span class="cgpa-value">94%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's Connect</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+      </div>
+      <div class="contact-wrapper reveal">
+        <div class="contact-info">
+          <p class="contact-lead">
+            I'm currently open to internship and full-time opportunities. 
+            Whether you have a question, a project idea, or just want to say hi — 
+            my inbox is always open!
+          </p>
+          <div class="contact-links">
+            <a href="mailto:shreeharisvbhat2005@gmail.com" class="contact-link-item" id="contactEmail">
+              <div class="cli-icon cli-email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="cli-text">
+                <span class="cli-label">Email</span>
+                <span class="cli-value">shreeharisvbhat2005@gmail.com</span>
+              </div>
+              <div class="cli-arrow">→</div>
+            </a>
+            <a href="https://www.linkedin.com/in/shreehari-s-v-694191284/" target="_blank" rel="noopener" class="contact-link-item" id="contactLinkedin">
+              <div class="cli-icon cli-linkedin">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </div>
+              <div class="cli-text">
+                <span class="cli-label">LinkedIn</span>
+                <span class="cli-value">Shreehari S V</span>
+              </div>
+              <div class="cli-arrow">→</div>
+            </a>
+            <a href="https://github.com/Shreehari615" target="_blank" rel="noopener" class="contact-link-item" id="contactGithub">
+              <div class="cli-icon cli-github">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </div>
+              <div class="cli-text">
+                <span class="cli-label">GitHub</span>
+                <span class="cli-value">Shreehari615</span>
+              </div>
+              <div class="cli-arrow">→</div>
+            </a>
+            <div class="contact-link-item no-link" id="contactPhone">
+              <div class="cli-icon cli-phone">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.34 9.58a19.79 19.79 0 01-3.07-8.67A2 2 0 012.25 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.54a16 16 0 006.29 6.29l.62-.62a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div class="cli-text">
+                <span class="cli-label">Phone</span>
+                <span class="cli-value">+91 93539 19651</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-cta-box">
+          <div class="cta-emoji">👋</div>
+          <h3>Open to Opportunities</h3>
+          <p>Internships, Full-time Roles, Freelance Projects, or Collaborations — let's build something great together!</p>
+          <a href="mailto:shreeharisvbhat2005@gmail.com" class="btn btn-primary btn-large" id="ctaEmailBtn">
+            Say Hello 🚀
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <span class="logo-bracket">&lt;</span>SSV<span class="logo-bracket">/&gt;</span>
+        </div>
+        <p class="footer-copy">Designed & built by <strong>Shreehari S V</strong> · 2025</p>
+        <div class="footer-socials">
+          <a href="https://github.com/Shreehari615" target="_blank" rel="noopener" aria-label="GitHub" id="footerGithub" class="footer-social">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/shreehari-s-v-694191284/" target="_blank" rel="noopener" aria-label="LinkedIn" id="footerLinkedin" class="footer-social">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="mailto:shreeharisvbhat2005@gmail.com" aria-label="Email" id="footerEmail" class="footer-social">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
